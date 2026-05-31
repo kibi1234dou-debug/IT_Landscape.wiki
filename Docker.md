@@ -23,6 +23,13 @@ Nu dat we ongeveer weten wat Docker is, laten we beginnen met het installeren.
 3. Run de installatie
 Om te zien of het gelukt is, ga op de terminal en schrijf deze prompt: docker --version
 
+## Image Pullen
+1. Ga naar terminal en typ : docker pull nginx
+
+## Container maken
+1. typ docker run -d -p 8080:80 --name my-web -server nginx
+2. check uw localhost: https://localhost:8080
+
 ## Tricks en Tips
 ### 1. .dockerignore : Ideaal om bepaalde files te negeren als u iets wilt sturen.
 ### 2. Alpine Linux : Is een lichte base voor uw images.
